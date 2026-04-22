@@ -1,0 +1,57 @@
+/* 1. The overall page background and font */
+body {
+    background-color: #f4ecd8; /* A deep aged paper color */
+    background-image: radial-gradient(#fff1d7 1px, transparent 1px); /* Subtle paper grain */
+    background-size: 20px 20px;
+    color: #3d2b1f;           /* Sepia-toned dark ink */
+    font-family: "Palatino", "Georgia", serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+}
+
+/* 2. Styling the input and button container */
+#chat-container {
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #c0b283;
+    border-radius: 4px;
+    width: 300px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #6b5b4b; /* Dark wood color */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8b7b6b; /* Lightens when you hover */
+}
+
+/* 3. The display area for the poem */
+#chat-output {
+    max-width: 500px;
+    text-align: center;
+    border-top: 2px solid #dcd0c0;
+    padding-top: 20px;
+}
+
+#chat-output {
+    font-style: italic;
+    line-height: 1.6;
+}
+
+h1 {
+    font-variant: small-caps; /* Gives it a formal, published look */
+    letter-spacing: 2px;
+    border-bottom: 1px solid #3d2b1f;
+    padding-bottom: 10px;
+}
